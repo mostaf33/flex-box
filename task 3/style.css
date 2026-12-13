@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.team{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: #F4F7FB;
+    min-height: 100vh;
+}
+.member{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+    text-align: center;
+    width: 250px;
+    height: 250px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    gap: 20px;
+    margin: 20px;
+}
+.avatar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1E59A6;
+    color: #fff;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    font-size: 30px;
+    font-weight: bold;
+}
+.member-name{
+    font-size: 20px;
+    font-weight: bold;
+}
+.member-job{
+    font-size: 16px;
+    color: #888;
+}

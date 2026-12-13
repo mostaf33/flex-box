@@ -1,0 +1,24 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.page{
+    height: 100vh;
+    background-color: #0F1F3A;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card{
+    width: 320px;
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+p{
+    margin-top: 10px;
+    color: #4c4b4b94;
+}
